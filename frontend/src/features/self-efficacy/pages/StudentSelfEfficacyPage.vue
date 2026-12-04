@@ -34,7 +34,7 @@ onMounted(load);
 <template>
   <section>
     <div class="course-banner">
-      <span aria-hidden="true">🧭</span><div>
+      <span class="belief-icon" aria-hidden="true">🌟🙂</span><div>
         <p class="eyebrow">
           {{ t("efficacy.checkIn") }}
         </p><h1>{{ t("efficacy.title") }}</h1><p>{{ t("efficacy.intro") }}</p>
@@ -101,3 +101,7 @@ onMounted(load);
     </AsyncState>
   </section>
 </template>
+
+<style scoped>
+.course-banner > .belief-icon { white-space: nowrap; font-size: 2rem; flex-shrink: 0; }
+</style>

@@ -54,7 +54,7 @@ onMounted(load);
       <p class="eyebrow">
         <span aria-hidden="true">🌤️ </span>{{ t("tagline") }}
       </p>
-      <h1>{{ t("myCourses") }}</h1>
+      <h1><span aria-hidden="true">📱 </span>{{ t("myCourses") }}</h1>
     </div>
     <form class="search-bar" @submit.prevent="search">
       <label class="sr-only" for="course-search">{{ t("search") }}</label><input

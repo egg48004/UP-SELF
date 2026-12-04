@@ -105,7 +105,7 @@ function loadRecording() { return moodApi.audio(current.value!.entry!.recordingI
 <template>
   <section class="student-mood">
     <div class="course-banner">
-      <span aria-hidden="true">🌤️</span>
+      <span aria-hidden="true">😊</span>
       <div>
         <p class="eyebrow">
           {{ t("mood.myMood") }}

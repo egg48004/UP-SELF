@@ -58,16 +58,16 @@ const mainLinks = computed(() => {
   const home = link(
     auth.homePath,
     "dashboard.home",
-    auth.isStudent ? "🏠" : "",
+    auth.isStudent ? "📖" : "",
   );
   if (auth.isStudent) {
     return [
       home,
-      link("/student/courses", "navigation.myLearning", "📚", learningPaths),
-      link("/student/assignments", "assignment.title", "📝"),
-      link("/student/mood", "efficacy.checkIn", "🧭", checkInPaths),
+      link("/student/courses", "navigation.myLearning", "📱", learningPaths),
+      link("/student/assignments", "assignment.title", "📄"),
+      link("/student/mood", "efficacy.checkIn", "😊", checkInPaths),
       ...(auth.can("goals:own")
-        ? [link("/student/goals", "goal.title", "🌱")]
+        ? [link("/student/goals", "goal.title", "🚩💰")]
         : []),
     ];
   }
@@ -116,9 +116,9 @@ const sectionLinks = computed(() => {
     return {
       label: t("efficacy.checkInSections"),
       items: [
-        link("/student/mood", "mood.myMood"),
+        link("/student/mood", "mood.myMood", "😊"),
         ...(auth.can("efficacy:own:read")
-          ? [link("/student/self-efficacy", "efficacy.title")]
+          ? [link("/student/self-efficacy", "efficacy.title", "🌟🙂")]
           : []),
         ...(auth.can("knowledge:own:read")
           ? [link("/student/knowledge", "knowledge.title")]
@@ -133,7 +133,7 @@ const sectionLinks = computed(() => {
     return {
       label: t("navigation.learningSections"),
       items: [
-        link("/student/courses", "myCourses"),
+        link("/student/courses", "myCourses", "📱"),
         ...(auth.can("learning:bookmark:own")
           ? [link("/student/saved-courses", "bookmark.title")]
           : []),

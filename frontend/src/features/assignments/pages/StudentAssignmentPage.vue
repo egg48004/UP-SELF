@@ -61,7 +61,7 @@ function selectFile(e: Event) {
     </RouterLink><AsyncState :loading="loading" @retry="refresh">
       <template v-if="assignment && work">
         <div class="course-banner">
-          <span aria-hidden="true">📝</span>
+          <span aria-hidden="true">📄</span>
           <div>
             <p class="eyebrow">
               {{ assignment.courseTitle }}

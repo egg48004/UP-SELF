@@ -96,7 +96,7 @@ onMounted(() => load());
 
 <template>
   <section class="goals-page">
-    <h1><span aria-hidden="true">🌱 </span>{{ t("goal.title") }}</h1>
+    <h1><span aria-hidden="true">🚩💰 </span>{{ t("goal.title") }}</h1>
     <p>{{ t("goal.intro") }}</p>
     <p class="muted">
       {{ t("goal.privacy") }}

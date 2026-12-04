@@ -59,6 +59,7 @@ async function created(id: number) {
           {{ t(auth.isStudent ? "dashboard.student" : "dashboard.mentor") }}
         </p>
         <h1>
+          <span v-if="auth.isStudent" aria-hidden="true">📄 </span>
           {{ t(auth.isStudent ? "assignment.myWork" : "assignment.teaching") }}
         </h1>
       </div>

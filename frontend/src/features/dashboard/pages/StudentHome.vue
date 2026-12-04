@@ -38,7 +38,7 @@ onMounted(load);
 <template>
   <section>
     <div class="course-banner">
-      <span aria-hidden="true">🌱</span>
+      <span aria-hidden="true">📖</span>
       <div>
         <p class="eyebrow">
           {{ t("dashboard.student") }}
@@ -84,7 +84,7 @@ onMounted(load);
         </section>
         <section class="panel">
           <h2>
-            <span aria-hidden="true">🧭 </span>{{ t("efficacy.checkIn") }}
+            <span aria-hidden="true">😊 </span>{{ t("efficacy.checkIn") }}
           </h2>
           <p>{{ t("mood.homeHelp") }}</p>
           <RouterLink class="button-link" to="/student/mood">
@@ -92,7 +92,7 @@ onMounted(load);
           </RouterLink>
         </section>
         <section class="panel">
-          <h2>📝 {{ t("assignment.myWork") }}</h2>
+          <h2><span aria-hidden="true">📄 </span>{{ t("assignment.myWork") }}</h2>
           <p v-if="!work.length">
             {{ t("assignment.empty") }}
           </p>
@@ -110,7 +110,7 @@ onMounted(load);
           </RouterLink>
         </section>
         <section class="panel">
-          <h2>📚 {{ t("myCourses") }}</h2>
+          <h2><span aria-hidden="true">📱 </span>{{ t("myCourses") }}</h2>
           <p v-if="!courses.length">
             {{ t("dashboard.emptyCourses") }}
           </p>
